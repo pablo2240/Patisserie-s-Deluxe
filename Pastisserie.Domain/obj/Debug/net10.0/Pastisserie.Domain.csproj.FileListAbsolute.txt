@@ -1,0 +1,11 @@
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\bin\Debug\net10.0\Pastisserie.Domain.deps.json
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\bin\Debug\net10.0\Pastisserie.Domain.dll
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\bin\Debug\net10.0\Pastisserie.Domain.pdb
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.AssemblyInfoInputs.cache
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.AssemblyInfo.cs
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.csproj.CoreCompileInputs.cache
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.dll
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\refint\Pastisserie.Domain.dll
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\Pastisserie.Domain.pdb
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Domain\obj\Debug\net10.0\ref\Pastisserie.Domain.dll

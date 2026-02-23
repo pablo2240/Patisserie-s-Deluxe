@@ -1,0 +1,15 @@
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\bin\Debug\net9.0\Pastisserie.Application.deps.json
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\bin\Debug\net9.0\Pastisserie.Application.dll
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\bin\Debug\net9.0\Pastisserie.Application.pdb
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\bin\Debug\net9.0\Pastisserie.Domain.dll
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\bin\Debug\net9.0\Pastisserie.Domain.pdb
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.csproj.AssemblyReference.cache
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.AssemblyInfoInputs.cache
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.AssemblyInfo.cs
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.csproj.CoreCompileInputs.cache
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisse.E3F0944D.Up2Date
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.dll
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\refint\Pastisserie.Application.dll
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\Pastisserie.Application.pdb
+C:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.Application\obj\Debug\net9.0\ref\Pastisserie.Application.dll

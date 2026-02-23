@@ -1,0 +1,6 @@
+@Pastisserie.API_HostAddress = http://localhost:5078
+
+GET {{Pastisserie.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

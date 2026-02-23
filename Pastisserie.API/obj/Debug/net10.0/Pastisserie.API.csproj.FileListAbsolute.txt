@@ -1,0 +1,8 @@
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.csproj.AssemblyReference.cache
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.AssemblyInfoInputs.cache
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.AssemblyInfo.cs
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.csproj.CoreCompileInputs.cache
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\reyes\Documents\Projects\PastisserieAPI\Pastisserie.API\obj\Debug\net10.0\Pastisserie.API.MvcApplicationPartsAssemblyInfo.cache

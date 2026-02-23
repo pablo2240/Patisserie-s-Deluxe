@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Definimos los colores aquí en lugar del archivo JS */
+  --color-patisserie-cream: #FFFCF5;
+  --color-patisserie-red: #F85555;
+  --color-patisserie-dark: #1F2937;
+  
+  /* Puedes agregar fuentes aquí si quieres en el futuro */
+  /* --font-serif: "TuFuente", serif; */
+}
+
+/* Estilos base */
+body {
+  /* Al definir --color-patisserie-cream, Tailwind crea automáticamente la clase bg-patisserie-cream */
+  @apply bg-patisserie-cream text-patisserie-dark;
+}
+
+/* Estilos para las barras de desplazamiento */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-patisserie-cream;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-patisserie-red/50 rounded-full hover:bg-patisserie-red;
+}
